@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Blooming Rose Image</title>
+
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:black;
+}
+
+.rose-container{
+    overflow:hidden;
+}
+
+.rose-container img{
+    width:400px;
+    transform:scale(0.3) rotate(-20deg);
+    opacity:0;
+    animation:bloom 4s ease forwards;
+}
+
+@keyframes bloom{
+    0%{
+        transform:scale(0.2) rotate(-30deg);
+        opacity:0;
+        filter:blur(10px);
+    }
+    50%{
+        opacity:0.7;
+        filter:blur(3px);
+    }
+    100%{
+        transform:scale(1) rotate(0deg);
+        opacity:1;
+        filter:blur(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="rose-container">
+    <img src="rose.jpg" alt="Blooming Rose">
+    <!-- <img src="images/rose.jpg" alt="Blooming Rose"> -->
+</div>
+
+</body>
+</html>
